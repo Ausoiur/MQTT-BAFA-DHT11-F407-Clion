@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/User/Inc/codetab.h" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Inc/iicoled.h" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Inc/led.h" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/adc.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/beep.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/iicoled.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/led.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/main.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/myiic.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/myspi.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/tim.c" charset="GB2312" />
+    <file url="file://$PROJECT_DIR$/User/Src/wdg.c" charset="GB2312" />
+  </component>
+</project>
